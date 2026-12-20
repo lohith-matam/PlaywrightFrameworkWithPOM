@@ -27,7 +27,7 @@ jobs:
 
       - name: Run Playwright tests
         env:
-          PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
+          PLAYWRIGHT_SERVICE_URL: ${{ secrets.PLAYWRIGHT_SERVICE_URL }}
         run: npx playwright test tests/api-tests/sample.spec.js --config=playwright.service.config.js
 
       - uses: actions/upload-artifact@v4
